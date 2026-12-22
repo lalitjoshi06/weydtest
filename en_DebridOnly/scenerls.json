@@ -8,7 +8,7 @@
     "hyper.stravo.site",
     "aged-hypr-173b.lalitjoshi06-9b1.workers.dev"
   ],
-  "base_url": "https://aged-hypr-173b.lalitjoshi06-9b1.workers.dev",
+  "base_url": "https://aged-hypr-173b.lalitjoshi06-9b1.workers",
   "search_url_format_episode": {
     "string_format": "/stream/series/%s:%d:%d.json",
     "replacement": [
