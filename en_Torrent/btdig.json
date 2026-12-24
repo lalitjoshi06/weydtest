@@ -1,26 +1,16 @@
 {
-  "name": "kickass",
+  "name": "rutor",
   "language": [
     "hi",
     "en"
   ],
   "domains": [
-    "kickasstorrents.to",
-    "kickass.torrentbay.st",
-    "kickass.torrentsbay.org",
-    "kickasstorrents.ninjaproxy1.com",
-    "kickasstorrents.proxyninja.org",
-    "kat.root.yt",
-    "kickasstorrents.abcproxy.org",
-    "kickasstorrent.cr",
-    "katcr.to",
-    "www.kickasstorrents.do",
-    "kickasstorrents.unblockninja.com",
-    "kickasstorrents.proxyninja.net"
+    "rutor.info",
+    "rutor.is"
   ],
-  "base_url": "https://kickasstorrents.to",
+  "base_url": "https://rutor.info",
   "search_url_format_episode": {
-    "string_format": "/usearch/%s+S%02dE%02d/?field=seeders&sorder=desc",
+    "string_format": "/search/%s+%02dx%02d",
     "replacement": [
       "title_lower",
       "season_int",
@@ -28,39 +18,38 @@
     ]
   },
   "search_url_format_movie": {
-    "string_format": "/usearch/%s+%04d/?field=seeders&sorder=desc",
+    "string_format": "/search/%s+%04d",
     "replacement": [
       "title_lower",
       "year_int"
     ]
   },
   "search_url_format_season_pack": {
-    "string_format": "/usearch/%s/?field=seeders&sorder=desc",
+    "string_format": "/search/%s",
     "replacement": [
       "title_lower"
     ]
   },
-  "more_pages_indicator": "div.pages",
-  "next_page_path": "a.turnoverButton.active + a.turnoverButton",
-  "next_page_path_attr": "abs:href",
-  "links_on_first_page": false,
-  "drill_down_path": "tr.odd a.cellMainLink, tr.even a.cellMainLink",
-  "drill_down_path_attr": "abs:href",
-  "max_more_pages": 5,
+  "more_pages_indicator": "",
+  "next_page_path": "",
+  "next_page_path_attr": "",
+  "links_on_first_page": true,
+  "drill_down_path": "",
+  "drill_down_path_attr": "",
   "is_torrent": true,
   "is_direct": false,
-  "links_container_path": "div.downloadButtonGroup",
+  "links_container_path": "tbody tr:has(td a[href^=\"magnet:?xt=\"])",
   "link_path": "",
   "link_path_attr": "",
-  "title_path": "/h1.novertmarg",
+  "title_path": "td:nth-of-type(2) a[href^=\"/torrent/\"]",
   "title_path_attr": "",
   "details_path": "|title_path|",
   "details_path_attr": "",
-  "magnet_path": "a[href^=magnet]",
+  "magnet_path": "a[href^=\"magnet:?xt=\"]",
   "magnet_path_attr": "href",
-  "seeders_path": "/div.seedBlock strong",
+  "seeders_path": "span.green",
   "seeders_path_attr": "",
-  "filesize_path": "/div.widgetSize strong",
+  "filesize_path": "td:nth-of-type(4)",
   "filesize_path_attr": "",
   "quality_path": "|title_path|",
   "quality_path_attr": "",
