@@ -12,9 +12,10 @@
     ]
   },
   "search_url_format_movie": {
-    "string_format": "/api/v1/search/?q=%s",
+    "string_format": "/api/v1/search/?q=%s+%04d",
     "replacement": [
-      "title_lower"
+      "title_lower",
+      "year_int"
     ]
   },
   "search_url_format_season_pack": {
@@ -27,7 +28,7 @@
     "path_to_array": "results",
     "path_title_in_array": "name",
     "path_hash": "infoHash",
-    "path_seeders": "seeders",
+    "path_seeders": "seeds",
     "path_size": "size",
     "path_quality": "resolution"
   },
