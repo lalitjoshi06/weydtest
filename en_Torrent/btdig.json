@@ -4,34 +4,34 @@
   "domains": ["therarbg.to", "therarbg.com", "rarbg.ninjaproxy1.com", "rarbg.proxyninja.org", "rarbg.torrentbay.st"],
   "base_url": "https://therarbg.to",
   "search_url_format_episode": {
-    "string_format": "/get-posts/order:-a:category:Other:keywords:%s+s%02de%02d:paginate_by:100:format:json/",
+    "string_format": "/api/v1/search/?q=%s+s%02de%02d",
     "replacement": [
-      "title",
+      "title_lower",
       "season_int",
       "episode_int"
     ]
   },
   "search_url_format_movie": {
-    "string_format": "/get-posts/order:-a:category:Other:keywords:%s+%04d:paginate_by:100:format:json/",
+    "string_format": "/api/v1/search/?q=%s",
     "replacement": [
-      "title",
-      "year_int"
+      "title_lower"
     ]
   },
   "search_url_format_season_pack": {
-    "string_format": "/get-posts/order:-a:category:Other:keywords:%s:paginate_by:100:format:json/",
+    "string_format": "/api/v1/search/?q=%s",
     "replacement": [
       "title_lower"
     ]
   },
   "api": {
     "path_to_array": "results",
-    "path_title_in_array": "n",
-    "path_hash": "h",
-    "path_seeders": "se",
-    "path_size": "s",
-    "path_quality": "c"
+    "path_title_in_array": "name",
+    "path_hash": "infoHash",
+    "path_seeders": "seeders",
+    "path_size": "size",
+    "path_quality": "resolution"
   },
+  "force_validate_titles": true,
   "is_torrent": true,
   "is_direct": false
 }
